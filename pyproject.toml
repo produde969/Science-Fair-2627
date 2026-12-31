@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "afprep"
+version = "0.1.0"
+description = "Research framework for information-preserving ECG preprocessing"
+requires-python = ">=3.11"
+dependencies = ["numpy", "wfdb>=4.2,<5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+afprep = "afprep.cli:main"
